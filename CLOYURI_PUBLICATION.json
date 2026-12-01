@@ -1,0 +1,8 @@
+{
+  "path": "external/json-c",
+  "repository": "cloyuri_android_external_json-c",
+  "source_revision": "cbade753dda0f21f6ee18b69e2e8cb0cb2b9c56f",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
